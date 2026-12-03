@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# ML artifacts
+saved_models/
+data/
+logs/
+results/
+
+# OS files
+.DS_Store
+Thumbs.db
